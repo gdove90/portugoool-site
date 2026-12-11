@@ -290,3 +290,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: MEDIUM (summarised fetch; tabs may load on selection); conversion impact NO DATA
 IMPLICATION: the fit guide is a weaker data source than the product pages; the data already exists on-site and could be reused.
 RECOMMENDED FUTURE ACTION: re-check /size-guide tabs in a rendered view if one becomes available; propose populating them from product-page charts (OWNER REVIEW).
+
+DATE: 2026-12-11
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-11/03-search-ecommerce.md (live pages fetched 2026-12-11)
+OBSERVATION: the Core Quarter Zip page gained use-case lines, a fuller description and a complete flat chart since 12-10; the delivery line still reads "overseas partner, 10 to 17 days". The short URL /shop/core-quarter-zip returns 404; the live slug is /shop/goal-athletics-core-quarter-zip.
+CLASSIFICATION: OBSERVED
+CONFIDENCE: HIGH for page text (summarised fetch); conversion impact NO DATA
+IMPLICATION: product slugs carry the brand prefix and differ from names, so any link used in copy must be copied from the sitemap, not guessed; a product page can improve overnight while the delivery conflict stays.
+RECOMMENDED FUTURE ACTION: take links only from the live sitemap; for OWNER REVIEW, approve one delivery line.
