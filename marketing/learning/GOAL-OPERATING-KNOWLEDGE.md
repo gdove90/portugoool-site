@@ -298,3 +298,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: HIGH for page text (summarised fetch); conversion impact NO DATA
 IMPLICATION: product slugs carry the brand prefix and differ from names, so any link used in copy must be copied from the sitemap, not guessed; a product page can improve overnight while the delivery conflict stays.
 RECOMMENDED FUTURE ACTION: take links only from the live sitemap; for OWNER REVIEW, approve one delivery line.
+
+DATE: 2026-12-14
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-14/03-search-ecommerce.md (live pages fetched 2026-12-14)
+OBSERVATION: /shipping-returns states "Free shipping from $70 after discounts" ($6.95 otherwise) and ships from the United States in 7-12 business days; the home page and Quarter Zip page text show no free-shipping line, and the Quarter Zip still says "overseas partner, 10 to 17 days".
+CLASSIFICATION: OBSERVED
+CONFIDENCE: HIGH for page text (summarised fetch); conversion impact NO DATA
+IMPLICATION: the threshold is confirmed but sits only on one policy page, so single-item buyers ($36 Quarter Zip) see shipping cost only late; with the 20% offer, bundles under about $87.50 miss the threshold.
+RECOMMENDED FUTURE ACTION: for OWNER REVIEW, surface the threshold on product pages and decide offer vs threshold wording; keep it out of social copy.
