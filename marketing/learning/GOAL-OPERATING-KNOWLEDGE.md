@@ -306,3 +306,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: HIGH for page text (summarised fetch); conversion impact NO DATA
 IMPLICATION: the threshold is confirmed but sits only on one policy page, so single-item buyers ($36 Quarter Zip) see shipping cost only late; with the 20% offer, bundles under about $87.50 miss the threshold.
 RECOMMENDED FUTURE ACTION: for OWNER REVIEW, surface the threshold on product pages and decide offer vs threshold wording; keep it out of social copy.
+
+DATE: 2026-12-16
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-16/03-search-ecommerce.md (live pages fetched 2026-12-16)
+OBSERVATION: product pages differ in how much buyer-facing text they carry: the Core Jogger states its use ("warm-ups, training sessions, and the walk home"), while the Quarter Zip and the $98 Raincoat describe features only, and the Raincoat shows no delivery time. /kit-wear repeats the Daily Contour Tee White vs light purple conflict and lists all products with name, colour and price only. Catalog unchanged (35 URLs).
+CLASSIFICATION: OBSERVED
+CONFIDENCE: HIGH for page text (summarised fetch); conversion and AI-citation impact NO DATA
+IMPLICATION: an on-site model for plain use-case wording already exists, so product-page copy can be aligned without new voice decisions; delivery wording needs one source across all pages.
+RECOMMENDED FUTURE ACTION: for OWNER REVIEW, approve a one-sentence use-case line for the Quarter Zip and Raincoat and one delivery line site-wide.
