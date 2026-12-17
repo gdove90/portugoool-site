@@ -314,3 +314,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: HIGH for page text (summarised fetch); conversion and AI-citation impact NO DATA
 IMPLICATION: an on-site model for plain use-case wording already exists, so product-page copy can be aligned without new voice decisions; delivery wording needs one source across all pages.
 RECOMMENDED FUTURE ACTION: for OWNER REVIEW, approve a one-sentence use-case line for the Quarter Zip and Raincoat and one delivery line site-wide.
+
+DATE: 2026-12-17
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-17/03-search-ecommerce.md (live pages fetched 2026-12-17)
+OBSERVATION: the Core Sweatpant ($38, relaxed) and Core Jogger ($48, tapered training) have no stated difference on either page, and the Sweatpant and Match Day Tee reuse the same generic lines ("For the session. And what's next.") with no delivery line. International delivery (2 to 3 weeks, duty/VAT) and regions served appear only on /shipping-returns.
+CLASSIFICATION: OBSERVED
+CONFIDENCE: HIGH for page text (summarised fetch); conversion and AI-citation impact NO DATA
+IMPLICATION: shoppers and AI systems cannot tell similar bottoms apart, and shipping reassurance sits on one page; generic editorial lines add no search intent.
+RECOMMENDED FUTURE ACTION: for OWNER REVIEW, add a one-line fit/use difference to Sweatpant and Jogger and one site-wide delivery line; keep both out of "interchangeable" social copy.
