@@ -322,3 +322,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: HIGH for page text (summarised fetch); conversion and AI-citation impact NO DATA
 IMPLICATION: shoppers and AI systems cannot tell similar bottoms apart, and shipping reassurance sits on one page; generic editorial lines add no search intent.
 RECOMMENDED FUTURE ACTION: for OWNER REVIEW, add a one-line fit/use difference to Sweatpant and Jogger and one site-wide delivery line; keep both out of "interchangeable" social copy.
+
+DATE: 2026-12-19
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-19/03-search-ecommerce.md (live pages fetched 2026-12-19)
+OBSERVATION: the sitemap URL /references renders an internal creative-direction showcase ("From Board to Browser": brand direction, page architecture, cinematic home, women's product page structure) followed by a second full product listing with prices. Catalog unchanged (35 URLs).
+CLASSIFICATION: OBSERVED
+CONFIDENCE: HIGH for page text (summarised fetch); indexing status and traffic NO DATA
+IMPLICATION: a public, sitemap-listed page can duplicate product names and prices and expose planning material; not a page to send social traffic to.
+RECOMMENDED FUTURE ACTION: for OWNER REVIEW, decide whether /references stays public; until then never link to it in copy.
