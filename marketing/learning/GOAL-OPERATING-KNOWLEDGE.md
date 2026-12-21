@@ -330,3 +330,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: HIGH for page text (summarised fetch); indexing status and traffic NO DATA
 IMPLICATION: a public, sitemap-listed page can duplicate product names and prices and expose planning material; not a page to send social traffic to.
 RECOMMENDED FUTURE ACTION: for OWNER REVIEW, decide whether /references stays public; until then never link to it in copy.
+
+DATE: 2026-12-21
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-21/03-search-ecommerce.md (live pages fetched 2026-12-21)
+OBSERVATION: the Core Quarter Zip page has alt text on only two of five images (main and editorial); three gallery images have none. The Raincoat page carries strong factual detail (seam-sealed, zip-off hood, pouch, ratings) but no delivery time and only the generic "Goes with your day." use line.
+CLASSIFICATION: OBSERVED
+CONFIDENCE: MEDIUM (summarised fetch may omit empty alt attributes); search and conversion impact NO DATA
+IMPLICATION: image alt coverage is uneven across product pages; factual product detail exists for AI systems to quote, the missing pieces are use sentence and delivery line.
+RECOMMENDED FUTURE ACTION: for OWNER REVIEW, add alt text to all gallery images; confirm in page source before citing.
