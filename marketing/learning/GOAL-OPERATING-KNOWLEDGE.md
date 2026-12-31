@@ -338,3 +338,11 @@ CLASSIFICATION: OBSERVED
 CONFIDENCE: MEDIUM (summarised fetch may omit empty alt attributes); search and conversion impact NO DATA
 IMPLICATION: image alt coverage is uneven across product pages; factual product detail exists for AI systems to quote, the missing pieces are use sentence and delivery line.
 RECOMMENDED FUTURE ACTION: for OWNER REVIEW, add alt text to all gallery images; confirm in page source before citing.
+
+DATE: 2026-12-31
+SOURCE: AEO, SEO & Ecommerce, marketing/daily-brief/2026-12-31/03-search-ecommerce.md (live pages fetched 2026-12-31)
+OBSERVATION: the home page now shows a cookie notice stating that advertising cookies measuring Instagram and Facebook ads are on, with an opt-out panel. The Quarter Zip page still says "overseas partner, 10 to 17 days" against 7-12 business days (US) on /shipping-returns; catalog unchanged (35 URLs).
+CLASSIFICATION: OBSERVED (notice text); SUPPORTED INFERENCE (paid or Instagram traffic may be arriving)
+CONFIDENCE: HIGH for page text (summarised fetch); whether ads are running and any traffic or conversion effect NO DATA
+IMPLICATION: if ad measurement is live, the delivery contradiction and missing home shipping terms now sit in front of paid visitors, raising the cost of leaving them unfixed.
+RECOMMENDED FUTURE ACTION: for OWNER REVIEW, approve one delivery line before any traffic push; Gary to confirm whether Meta ads are running.
